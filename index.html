@@ -123,7 +123,6 @@
                     </a>
                 </div>
 
-
                 <div class="column is-one-quarter">
                     <a href="https://www.ntnu.edu/employees/konstantinos.alexis">
                         <div class="card">
@@ -145,7 +144,6 @@
                         </div>
                     </a>
                 </div>
-
                 <div class="column is-one-quarter">
                     <a href="https://www.tudelft.nl/en/staff/g.c.h.e.decroon/">
                         <div class="card">
@@ -238,6 +236,29 @@
                     </a>
                 </div>
 
+
+                <div class="column is-one-quarter">
+                    <a href="https://www.uni-paderborn.de/en/person/52265">
+                        <div class="card">
+                            <div class="card-image">
+                                <figure class="image">
+                                    <img class="is-rounded"
+                                        src="https://pm.uni-paderborn.de/_Resources/Persistent/Thumbnails/310x310/52265.png"
+                                        alt="Placeholder image">
+                                </figure>
+                            </div>
+                            <div class="card-content">
+                                <div class="media">
+                                    <div class="media-content" style="overflow-x: unset;">
+                                        <p class="title is-7 is-spaced">Dr. Adrian Redder</p>
+                                        <p class="subtitle is-7">Paderborn University</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
             </div>
 
         </div>
@@ -291,6 +312,17 @@
             display: block;
             margin: 0 auto;
             border-radius: 50%;
+        }
+        
+        /* Ensure all cards have the same height */
+        .card {
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .card-content {
+            flex-grow: 1;
         }
 
         @media (max-width: 768px) {
