@@ -34,43 +34,353 @@
 
     <section class="section" id="Motivation">
         <div class="container is-max-desktop content">
-            <h1 class="title">Generative Foundation Models for Robotics: From Language and Vision to Embodied Action</h1>
-            <h2 class="title">Abstract</h2>
-            <div class="content has-text-justified">
-                The convergence of generative foundation models with robotics represents a paradigm shift toward truly
-                intelligent, adaptable robotic systems. This special event explores how large-scale generative
-                models—including language models, visual language models, diffusion models, flow matching, variational
-                autoencoders, and normalizing flows—are revolutionizing robotics by bridging the gap between high-level
-                semantic understanding and low-level motor control, enabling robots to understand natural language
-                instructions, perceive complex visual scenes, and execute sophisticated robotic tasks in complex
-                environments.
+            <h1 class="title has-text-centered" style="margin-bottom: 40px;">
+                Generative Foundation Models for Robotics:<br>
+                <span style="color: #667eea;">From Language and Vision to Embodied Action</span>
+            </h1>
+            
+            <div class="box" style="background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%); border-left: 5px solid #667eea; padding: 30px;">
+                <h2 class="title is-4" style="color: #667eea;">
+                    <i class="fas fa-book-open"></i> Abstract
+                </h2>
+                <div class="content has-text-justified" style="font-size: 1.05em; line-height: 1.8;">
+                    The convergence of generative foundation models with robotics represents a paradigm shift toward truly
+                    intelligent, adaptable robotic systems. This special event explores how large-scale generative
+                    models—including language models, visual language models, diffusion models, flow matching, variational
+                    autoencoders, and normalizing flows—are revolutionizing robotics by bridging the gap between high-level
+                    semantic understanding and low-level motor control, enabling robots to understand natural language
+                    instructions, perceive complex visual scenes, and execute sophisticated robotic tasks in complex
+                    environments.
+                </div>
             </div>
-            <h2 class="title">Topics</h2>
-            <div class="content has-text-justified">
-                Within this context, the scope of this special session includes, but is not limited to, the following topics:
-                <ul>
-                    <li>Diffusion models for robot trajectory planning and control</li>
-                    <li>Generative adversarial networks in robotics applications</li>
-                    <li>Flow matching techniques for robotic control</li>
-                    <li>Language-guided robot manipulation and navigation</li>
-                    <li>Meta-learning for adaptive robotic behaviors</li>
-                    <li>Multi-task planning and execution</li>
-                    <li>Transfer learning across robotic domains and environments</li>
-                    <li>Generative imitation learning from human demonstrations</li>
-                    <li>Generative design of robot morphologies</li>
-                    <li>Co-evolution of robot structure and control</li>
-                    <li>Curriculum learning with generative models</li>
-                    <li>Constraint-aware generative planning</li>
-                </ul>
+
+            <div class="box" style="background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%); border-left: 5px solid #667eea; padding: 30px; margin-top: 30px;">
+                <h2 class="title is-4" style="color: #667eea; margin-bottom: 25px;">
+                    <i class="fas fa-list-ul"></i> Topics of Interest
+                </h2>
+                <p style="margin-bottom: 25px; font-size: 1.05em; color: #666;">
+                    Within this context, the scope of this special session includes, but is not limited to, the following topics:
+                </p>
+                
+                <div class="columns is-multiline">
+                    <div class="column is-half">
+                        <ul style="list-style: none; padding-left: 0;">
+                            <li style="padding: 10px 0; border-bottom: 1px solid rgba(102, 126, 234, 0.1);">
+                                <i class="fas fa-chevron-right" style="color: #667eea; font-size: 0.9em;"></i> 
+                                <span style="margin-left: 10px;">Diffusion models for robot trajectory planning and control</span>
+                            </li>
+                            <li style="padding: 10px 0; border-bottom: 1px solid rgba(102, 126, 234, 0.1);">
+                                <i class="fas fa-chevron-right" style="color: #667eea; font-size: 0.9em;"></i> 
+                                <span style="margin-left: 10px;">Generative adversarial networks in robotics applications</span>
+                            </li>
+                            <li style="padding: 10px 0; border-bottom: 1px solid rgba(102, 126, 234, 0.1);">
+                                <i class="fas fa-chevron-right" style="color: #667eea; font-size: 0.9em;"></i> 
+                                <span style="margin-left: 10px;">Flow matching techniques for robotic control</span>
+                            </li>
+                            <li style="padding: 10px 0; border-bottom: 1px solid rgba(102, 126, 234, 0.1);">
+                                <i class="fas fa-chevron-right" style="color: #667eea; font-size: 0.9em;"></i> 
+                                <span style="margin-left: 10px;">Language-guided robot manipulation and navigation</span>
+                            </li>
+                            <li style="padding: 10px 0; border-bottom: 1px solid rgba(102, 126, 234, 0.1);">
+                                <i class="fas fa-chevron-right" style="color: #667eea; font-size: 0.9em;"></i> 
+                                <span style="margin-left: 10px;">Meta-learning for adaptive robotic behaviors</span>
+                            </li>
+                            <li style="padding: 10px 0;">
+                                <i class="fas fa-chevron-right" style="color: #667eea; font-size: 0.9em;"></i> 
+                                <span style="margin-left: 10px;">Multi-task planning and execution</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="column is-half">
+                        <ul style="list-style: none; padding-left: 0;">
+                            <li style="padding: 10px 0; border-bottom: 1px solid rgba(102, 126, 234, 0.1);">
+                                <i class="fas fa-chevron-right" style="color: #667eea; font-size: 0.9em;"></i> 
+                                <span style="margin-left: 10px;">Transfer learning across robotic domains and environments</span>
+                            </li>
+                            <li style="padding: 10px 0; border-bottom: 1px solid rgba(102, 126, 234, 0.1);">
+                                <i class="fas fa-chevron-right" style="color: #667eea; font-size: 0.9em;"></i> 
+                                <span style="margin-left: 10px;">Generative imitation learning from human demonstrations</span>
+                            </li>
+                            <li style="padding: 10px 0; border-bottom: 1px solid rgba(102, 126, 234, 0.1);">
+                                <i class="fas fa-chevron-right" style="color: #667eea; font-size: 0.9em;"></i> 
+                                <span style="margin-left: 10px;">Generative design of robot morphologies</span>
+                            </li>
+                            <li style="padding: 10px 0; border-bottom: 1px solid rgba(102, 126, 234, 0.1);">
+                                <i class="fas fa-chevron-right" style="color: #667eea; font-size: 0.9em;"></i> 
+                                <span style="margin-left: 10px;">Co-evolution of robot structure and control</span>
+                            </li>
+                            <li style="padding: 10px 0; border-bottom: 1px solid rgba(102, 126, 234, 0.1);">
+                                <i class="fas fa-chevron-right" style="color: #667eea; font-size: 0.9em;"></i> 
+                                <span style="margin-left: 10px;">Curriculum learning with generative models</span>
+                            </li>
+                            <li style="padding: 10px 0;">
+                                <i class="fas fa-chevron-right" style="color: #667eea; font-size: 0.9em;"></i> 
+                                <span style="margin-left: 10px;">Constraint-aware generative planning</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
-    <section class="section" id="location">
+    <section class="section" id="dates" style="background-color: #f9f9f9;">
         <div class="container is-max-desktop content">
-            <h2 class="title">Location</h2>
-            <div class="map-container">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2332.590793832339!2d5.709539311721084!3d50.838725559213785!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c0e984c10bc78d%3A0x11310fc6c0fade4c!2sMaastrichts%20Expositie%20en%20Congres%20Centrum!5e1!3m2!1sde!2sde!4v1759849988745!5m2!1sde!2sde" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <h2 class="title has-text-centered">Important Dates & Deadlines</h2>
+            
+            <div class="columns is-multiline">
+                <div class="column is-half">
+                    <div class="box" style="height: 100%; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white;">
+                        <h3 class="title is-4" style="color: white; border-bottom: 2px solid rgba(255,255,255,0.3); padding-bottom: 10px; margin-bottom: 15px;">
+                            <i class="fas fa-calendar-alt"></i> November 2025
+                        </h3>
+                        <div class="content" style="color: white;">
+                            <p><strong>1 November:</strong> Special sessions, tutorials and workshops proposals final deadline.</p>
+                            <div style="background-color: rgba(255,255,255,0.1); padding: 15px; border-radius: 8px; margin: 15px 0; border-left: 4px solid #ffd700;">
+                                <p style="margin: 0; font-style: italic; font-size: 0.95em;">
+                                    <i class="fas fa-info-circle"></i> To facilitate promotion and maximize participation, proposals will be reviewed on a rolling basis 
+                                    until the final deadline (1 Nov 2025), with notifications asap. Early submissions are strongly encouraged!
+                                </p>
+                            </div>
+                            <p><strong>14 November:</strong> Competition proposals final deadline</p>
+                            <p><strong>21 November:</strong> Special sessions, competitions, tutorials and workshops notification deadline.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="column is-half">
+                    <div class="box" style="height: 100%; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: white;">
+                        <h3 class="title is-4" style="color: white; border-bottom: 2px solid rgba(255,255,255,0.3); padding-bottom: 10px; margin-bottom: 15px;">
+                            <i class="fas fa-calendar-alt"></i> January 2026
+                        </h3>
+                        <div class="content" style="color: white;">
+                            <p style="font-size: 1.05em;"><strong>31 January:</strong> Paper submission deadline</p>
+                            <p style="font-size: 0.9em;">(23:59, anywhere on Earth, i.e. UTC-12)</p>
+                            <div style="background-color: rgba(255,255,255,0.2); padding: 10px; border-radius: 8px; margin-top: 10px;">
+                                <p style="margin: 0; font-weight: bold;">
+                                    <i class="fas fa-exclamation-triangle"></i> No extension will be given!
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="column is-half">
+                    <div class="box" style="height: 100%; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); color: white;">
+                        <h3 class="title is-4" style="color: white; border-bottom: 2px solid rgba(255,255,255,0.3); padding-bottom: 10px; margin-bottom: 15px;">
+                            <i class="fas fa-calendar-alt"></i> March 2026
+                        </h3>
+                        <div class="content" style="color: white;">
+                            <p><strong>15 March:</strong> Paper acceptance notification</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="column is-half">
+                    <div class="box" style="height: 100%; background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); color: white;">
+                        <h3 class="title is-4" style="color: white; border-bottom: 2px solid rgba(255,255,255,0.3); padding-bottom: 10px; margin-bottom: 15px;">
+                            <i class="fas fa-calendar-alt"></i> April 2026
+                        </h3>
+                        <div class="content" style="color: white;">
+                            <p><strong>15 April:</strong> Camera-ready papers</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="column is-full">
+                    <div class="box" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); color: white;">
+                        <h3 class="title is-4" style="color: white; border-bottom: 2px solid rgba(255,255,255,0.3); padding-bottom: 10px; margin-bottom: 15px;">
+                            <i class="fas fa-calendar-check"></i> June 2026 - Conference
+                        </h3>
+                        <div class="columns is-mobile is-multiline" style="color: white;">
+                            <div class="column is-one-third-tablet is-full-mobile has-text-centered">
+                                <div style="background-color: rgba(255,255,255,0.2); padding: 20px; border-radius: 10px; height: 100%;">
+                                    <p style="font-size: 2em; margin: 0; font-weight: bold;">21</p>
+                                    <p style="font-size: 1.2em; margin: 5px 0;"><strong>Tutorials</strong></p>
+                                </div>
+                            </div>
+                            <div class="column is-one-third-tablet is-full-mobile has-text-centered">
+                                <div style="background-color: rgba(255,255,255,0.2); padding: 20px; border-radius: 10px; height: 100%;">
+                                    <p style="font-size: 2em; margin: 0; font-weight: bold;">22-26</p>
+                                    <p style="font-size: 1.2em; margin: 5px 0;"><strong>Conference</strong></p>
+                                </div>
+                            </div>
+                            <div class="column is-one-third-tablet is-full-mobile has-text-centered">
+                                <div style="background-color: rgba(255,255,255,0.2); padding: 20px; border-radius: 10px; height: 100%;">
+                                    <p style="font-size: 2em; margin: 0; font-weight: bold;">24</p>
+                                    <p style="font-size: 1.2em; margin: 5px 0;"><strong>Industry Day</strong></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="submission">
+        <div class="container is-max-desktop content">
+            <h2 class="title has-text-centered">Information for Authors</h2>
+            
+            <div class="columns is-multiline">
+                <!-- Submission Guidelines -->
+                <div class="column is-full">
+                    <div class="box" style="border-left: 5px solid #667eea; background: linear-gradient(to right, rgba(102, 126, 234, 0.05), white);">
+                        <h3 class="title is-5" style="color: #667eea;">
+                            <i class="fas fa-file-alt"></i> Submission Guidelines
+                        </h3>
+                        <div class="content">
+                            <ul style="list-style-type: none; padding-left: 0;">
+                                <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: #667eea;"></i> <strong>Double-blind review:</strong> Anonymize all submissions</li>
+                                <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: #667eea;"></i> <strong>Original work:</strong> Not published or under review elsewhere</li>
+                                <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: #667eea;"></i> <strong>AI disclosure:</strong> Declare AI-generated text in acknowledgements with citations</li>
+                                <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: #667eea;"></i> <strong>No authorship changes</strong> after acceptance</li>
+                                <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: #667eea;"></i> Adhere to <a href="https://www.ieee.org/about/corporate/governance/p7-8" target="_blank">IEEE Code of Ethics</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Format & Page Limits -->
+                <div class="column is-half">
+                    <div class="box" style="height: 100%; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white;">
+                        <h3 class="title is-5" style="color: white;">
+                            <i class="fas fa-file-code"></i> Format & Page Limits
+                        </h3>
+                        <div class="content" style="color: white;">
+                            <p><strong>Template:</strong> IEEE conference proceedings, 10pt body text</p>
+                            <p><strong>LaTeX:</strong> <code style="background: rgba(255,255,255,0.2); padding: 2px 6px; border-radius: 3px;">\documentclass[10pt,conference]{IEEEtran}</code></p>
+                            <div style="background: rgba(255,255,255,0.15); padding: 15px; border-radius: 8px; margin-top: 15px;">
+                                <p style="margin: 0;"><strong>Full papers:</strong> Up to 6 pages</p>
+                                <p style="margin: 10px 0 0 0; font-size: 0.9em;"><i class="fas fa-plus"></i> Max 2 extra pages allowed (additional fee applies)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Open Science -->
+                <div class="column is-half">
+                    <div class="box" style="height: 100%; background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); color: white;">
+                        <h3 class="title is-5" style="color: white;">
+                            <i class="fas fa-globe"></i> Open Science
+                        </h3>
+                        <div class="content" style="color: white;">
+                            <p><strong>We encourage code/data sharing!</strong></p>
+                            <ul style="color: white;">
+                                <li>Add a note in your introduction about data/code availability</li>
+                                <li>Include repository link in camera-ready paper</li>
+                                <li>Recommended: <a href="https://zenodo.org" target="_blank" style="color: white; text-decoration: underline;">Zenodo</a> (provides DOI)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Important Notes -->
+                <div class="column is-full">
+                    <div class="notification is-warning is-light">
+                        <h3 class="title is-6"><i class="fas fa-exclamation-triangle"></i> Important Notes</h3>
+                        <div class="content">
+                            <ul style="margin-bottom: 0;">
+                                <li><strong>Plagiarism checks:</strong> All papers will be screened (see <a href="https://www.ieee.org/publications/rights/plagiarism/plagiarism.html" target="_blank">IEEE Plagiarism FAQ</a>)</li>
+                                <li><strong>Formatting:</strong> Alterations from template may result in desk rejection</li>
+                                <li><strong>Publication:</strong> Requires camera-ready submission, registration fee payment, and author presentation at conference</li>
+                                <li><strong>J2C papers:</strong> Must be from IEEE Transactions journals (CIS-sponsored) published in past 2 years</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Submission System -->
+                <div class="column is-full has-text-centered">
+                    <div class="box" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: white; padding: 30px;">
+                        <h3 class="title is-4" style="color: white; margin-bottom: 15px;">
+                            <i class="fas fa-paper-plane"></i> Ready to Submit?
+                        </h3>
+                        <p style="font-size: 1.1em; margin-bottom: 20px;">Submit through the IEEE WCCI 2026 online submission system</p>
+                        <button class="button is-light is-large" disabled>
+                            <span class="icon"><i class="fas fa-link"></i></span>
+                            <span>Submission Link (Coming Soon)</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="location" style="background-color: #f9f9f9;">
+        <div class="container is-max-desktop content">
+            <h2 class="title has-text-centered">
+                <i class="fas fa-map-marker-alt" style="color: #667eea;"></i> Conference Location
+            </h2>
+            
+            <div class="columns is-centered">
+                <div class="column is-10">
+                    <div class="box" style="padding: 0; overflow: hidden; border-radius: 15px; box-shadow: 0 8px 16px rgba(0,0,0,0.1);">
+                        <!-- Location Header -->
+                        <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 30px; text-align: center; color: white;">
+                            <h3 class="title is-3" style="color: white; margin-bottom: 10px;">
+                                Maastricht Exhibition & Congress Centre
+                            </h3>
+                            <p style="font-size: 1.1em; margin-bottom: 5px;">
+                                <i class="fas fa-map-pin"></i> Forum 100, 6229 GV Maastricht, Netherlands
+                            </p>
+                            <p style="font-size: 1em; opacity: 0.9;">
+                                <i class="fas fa-calendar"></i> June 22-26, 2026
+                            </p>
+                        </div>
+
+                        <!-- Map Container -->
+                        <div class="map-container" style="margin: 0;">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2332.590793832339!2d5.709539311721084!3d50.838725559213785!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c0e984c10bc78d%3A0x11310fc6c0fade4c!2sMaastrichts%20Expositie%20en%20Congres%20Centrum!5e1!3m2!1sde!2sde!4v1759849988745!5m2!1sde!2sde" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+
+                        <!-- Info Cards -->
+                        <div style="padding: 30px;">
+                            <div class="columns is-multiline is-mobile">
+                                <div class="column is-half-tablet is-full-mobile">
+                                    <div style="text-align: center; padding: 20px; background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(118, 75, 162, 0.1)); border-radius: 10px; height: 100%;">
+                                        <span style="font-size: 2.5em; color: #667eea;">
+                                            <i class="fas fa-plane"></i>
+                                        </span>
+                                        <h4 class="title is-6" style="margin-top: 10px; margin-bottom: 5px;">Nearest Airport</h4>
+                                        <p style="font-size: 0.95em; color: #555;">Maastricht Aachen Airport (MST)</p>
+                                        <p style="font-size: 0.9em; color: #888;">~10 km away</p>
+                                    </div>
+                                </div>
+                                <div class="column is-half-tablet is-full-mobile">
+                                    <div style="text-align: center; padding: 20px; background: linear-gradient(135deg, rgba(67, 233, 123, 0.1), rgba(56, 249, 215, 0.1)); border-radius: 10px; height: 100%;">
+                                        <span style="font-size: 2.5em; color: #43e97b;">
+                                            <i class="fas fa-train"></i>
+                                        </span>
+                                        <h4 class="title is-6" style="margin-top: 10px; margin-bottom: 5px;">Train Station</h4>
+                                        <p style="font-size: 0.95em; color: #555;">Maastricht Central Station</p>
+                                        <p style="font-size: 0.9em; color: #888;">~3 km from venue</p>
+                                    </div>
+                                </div>
+                                <div class="column is-half-tablet is-full-mobile">
+                                    <div style="text-align: center; padding: 20px; background: linear-gradient(135deg, rgba(240, 147, 251, 0.1), rgba(245, 87, 108, 0.1)); border-radius: 10px; height: 100%;">
+                                        <span style="font-size: 2.5em; color: #f093fb;">
+                                            <i class="fas fa-hotel"></i>
+                                        </span>
+                                        <h4 class="title is-6" style="margin-top: 10px; margin-bottom: 5px;">Accommodation</h4>
+                                        <p style="font-size: 0.95em; color: #555;">Multiple hotels nearby</p>
+                                        <p style="font-size: 0.9em; color: #888;">Details coming soon</p>
+                                    </div>
+                                </div>
+                                <div class="column is-half-tablet is-full-mobile">
+                                    <div style="text-align: center; padding: 20px; background: linear-gradient(135deg, rgba(79, 172, 254, 0.1), rgba(0, 242, 254, 0.1)); border-radius: 10px; height: 100%;">
+                                        <span style="font-size: 2.5em; color: #4facfe;">
+                                            <i class="fas fa-city"></i>
+                                        </span>
+                                        <h4 class="title is-6" style="margin-top: 10px; margin-bottom: 5px;">City Center</h4>
+                                        <p style="font-size: 0.95em; color: #555;">Historic Maastricht</p>
+                                        <p style="font-size: 0.9em; color: #888;">~2 km from venue</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
